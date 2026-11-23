@@ -23,10 +23,9 @@ But still **backspace** could be pressed with an index finger.
 
 **Esc** placed on an extremely rarely used **CapsLock** position so it would not harm your typing.
 
-It could be looks like **Alt** and **Ctrl** are swapped but it is not.
-**Alt** is on it's regular place related to the letters.
-Considering that you have 6 different keys to press with your thumbs instead of a single space bar
-having **Ctrl** in this area is not a big deal.
+It looks like **Alt** and **Ctrl** are swapped but they are not.
+**Alt** is almost on it's regular position related to the letters (somewhere under X-Z and &lt;-&gt;).
+Having **Ctrl** in this area is not a big dial considering that your thumbs should work with 6 more different keys instead of single a space bar.
 
 Maybe right Alt could be replaced with something else but I will leave it symmetrical for now.
 
@@ -38,14 +37,14 @@ Enter & Esc are located in familiar places with CapsLock as well.
 
 Delete is present on this layer with an another Backspace.
 
-Left half is almost empty.
+Left half is almost empty for now.
 
 ### Layer 2
 
-This is mostly for your Fn buttons and a NumPad.
-Num pad layout is not exacly the same but it is better than having a separate layer for it.
+This is mostly for your Fn buttons, NumPad and braces.
+Some num pad keys are rearranged to fit less rows.
 
-I think it is more convenient to use "_","+","{","}" without Shift so there are separate keys for the left hand.
+Pressing "_","+","{","}","&lt;","&gt;" without Shift is more comfortable.
 
 Esc, Enter & CapsLock are still on familiar places.
 
