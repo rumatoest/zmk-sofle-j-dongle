@@ -57,7 +57,7 @@ You can get use to it and may not touch your mouse most of the time.
 
 This is and odd type of layer with only keyboard specific configs and symmetric buttons for a system actions: soft off, reset, bootloader.
 
-Cfg layer is togglable from both halves.
+Cfg layer is togglable from both halves (by pressing two keys around layer key while holding the latter).
 **And there is a reason for that** in a case if half of keyboard lost connection or lagging you can toggle it to cfg layer and reset.
 
 ![KB Layour](keymap-drawer/eyelash_sofle.svg)
