@@ -96,7 +96,7 @@
 &kp ESCAPE    &none   &none   &none   &none   &none     &msc SCRL_UP     &kp C_PREV     &kp C_NEXT      &kp C_PP        &kp PRINTSCREEN  &kp MINUS         &kp EQUAL
 &none         &none   &none   &none   &none   &none     &msc SCRL_DOWN   &kp PAGE_UP    &kp HOME        &kp UP_ARROW    &kp END          &kp LEFT_BRACKET  &kp RIGHT_BRACKET
 &kp CAPSLOCK  &none   &none   &none   &none   &none     &msc SCRL_LEFT   &kp PAGE_DOWN  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &none             &kp ENTER
-&trans        &none   &none   &none   &none   &none     &msc SCRL_RIGHT  &none          &kp BACKSPACE   &none           &kp DELETE       &kp BACKSLASH     &trans
+&trans        &none   &none   &none   &none   &none     &msc SCRL_RIGHT  &kp ESC        &kp BACKSPACE   &none           &kp DELETE       &kp BACKSLASH     &trans
 &kp C_MUTE    &trans  &trans  &trans  &trans  &trans    &mkp RCLK        &trans         &trans          &trans          &trans           &trans
             >;
 
